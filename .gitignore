@@ -1,0 +1,6 @@
+.venv/
+data/
+old/
+pdf_docs/
+csv_data/
+chroma_db/
